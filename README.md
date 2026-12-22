@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 
+### DATE: 10-03-2026
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -60,8 +60,19 @@
 
 ## Output:
 
-### Name: 
-### Register Number:
+<img width="1673" height="849" alt="image" src="https://github.com/user-attachments/assets/cb677a0d-22b3-4474-9ba5-fb042d49f199" />
+
+<img width="611" height="712" alt="image" src="https://github.com/user-attachments/assets/5edf4a7d-3ace-4804-926b-156808751304" />
+
+<img width="738" height="793" alt="image" src="https://github.com/user-attachments/assets/4baa0116-9e2f-4b8e-a428-c21d17321023" />
+
+<img width="718" height="469" alt="image" src="https://github.com/user-attachments/assets/44d03107-1130-422d-921a-0864fe9cfe00" />
+
+<img width="616" height="835" alt="image" src="https://github.com/user-attachments/assets/3042bc4c-0e4e-47c1-bb72-2e3271a57e7a" />
+
+
+### Name: D Vergin Jenifer
+### Register Number: 212223240174
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
